@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.venv/
+uploads/*
+models_store/*.pth
+.pytest_cache/
+!uploads/.gitkeep

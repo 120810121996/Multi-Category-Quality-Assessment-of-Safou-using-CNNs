@@ -360,11 +360,5 @@ pytest -v --cov=app --cov-report=term-missing
 4. Écrire les tests correspondants.
 5. Ouvrir une Pull Request avec une description claire.
 
-Style : `ruff` (lint + format), `mypy` (typage) — configuration à ajouter dans
-`pyproject.toml`.
 
----
 
-## 📄 Licence
-
-À définir (MIT, Apache 2.0, propriétaire…). Voir le fichier `LICENSE` s'il existe.
